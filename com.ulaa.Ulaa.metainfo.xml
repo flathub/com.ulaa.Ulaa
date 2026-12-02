@@ -58,6 +58,14 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="2.53.2" date="2026-12-02">
+      <description>
+        <ul>
+          <li>[Enterprise] Added native file upload policy enforcement across supported file upload entry points on desktop and android platforms.</li>
+          <li>Updated with the latest security patches and performance enhancements. Chromium engine updated to 158.0.8127.107.</li>
+        </ul>
+      </description>
+    </release>
     <release version="2.53.1" date="2026-11-24">
       <description>
         <ul>
