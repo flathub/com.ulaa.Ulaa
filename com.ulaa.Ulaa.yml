@@ -98,9 +98,9 @@ modules:
       - install -Dm 644 com.ulaa.Ulaa.svg /app/share/icons/hicolor/scalable/apps/com.ulaa.Ulaa.svg
     sources:
       - type: extra-data
-        url: https://ulaa.zoho.com/release/linux/stable/Ulaa-Browser-v2.53.2-amd64.deb
-        sha256: 9823c7638a86dddff9cd87f60db4bbd830d6d0522cdbe710e3dbffc6abd5aa05
-        size: 173429414
+        url: https://ulaa.zoho.com/release/linux/stable/Ulaa-Browser-v2.54.0-amd64.deb
+        sha256: 35e69933b604a1f5e50e6666b83a8e8c470be9407214f02cac0526cc93c018ac
+        size: 172724226
         filename: ulaa.deb
         x-checker-data:
           type: debian-repo
