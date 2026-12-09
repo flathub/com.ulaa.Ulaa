@@ -58,6 +58,18 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="2.54.0" date="2026-12-09">
+      <description>
+        <ul>
+          <li>[Desktop][Experiment] Added the 'X-Ulaa-Version' request header to identify requests originating from Ulaa.</li>
+          <li>[Desktop][Enterprise] Introduced the UlaaAIFeatures policy, enabling administrators to control Zia feature availability by forcing features on or off.</li>
+          <li>[Desktop] Zia-powered tools are now disabled by default and require user consent before use.</li>
+          <li>[Desktop][Experiment][BugFix] Resolved a buffer overflow crash and addressed false-positive warnings in phishing detection.</li>
+          <li>[Desktop][Enterprise][BugFix] Extended DevTools policy enforcement to cover remote debugging.</li>
+          <li>Updated with the latest security patches and performance enhancements. Chromium engine updated to 159.0.8154.59.</li>
+        </ul>
+      </description>
+    </release>
     <release version="2.53.2" date="2026-12-02">
       <description>
         <ul>
