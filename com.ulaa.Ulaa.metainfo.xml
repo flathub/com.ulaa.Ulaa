@@ -58,6 +58,15 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="2.54.1" date="2026-12-16">
+      <description>
+        <ul>
+          <li>[Desktop][Enterprise] Improved enterprise policy enforcement to ensure consistent application across different page types.</li>
+          <li>[Desktop][BugFix] Enhanced stylesheet handling during navigation in Smart Dark mode and strengthened CSS isolation.</li>
+          <li>Updated with the latest security patches and performance enhancements. Chromium engine updated to 159.0.8154.107.</li>
+        </ul>
+      </description>
+    </release>
     <release version="2.54.0" date="2026-12-09">
       <description>
         <ul>
