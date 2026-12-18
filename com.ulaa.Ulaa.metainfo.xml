@@ -58,6 +58,14 @@
     </screenshot>
   </screenshots>
   <releases>
+    <release version="2.54.2" date="2026-12-18">
+      <description>
+        <ul>
+          <li>Introducing the Winter Theme across desktop and mobile platforms.</li>
+          <li>Updated with the latest security patches and performance enhancements. Chromium engine updated to 159.0.8154.112.</li>
+        </ul>
+      </description>
+    </release>
     <release version="2.54.1" date="2026-12-16">
       <description>
         <ul>
